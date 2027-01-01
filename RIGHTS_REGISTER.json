@@ -206,6 +206,27 @@
       "license": "CC-BY-4.0",
       "grantor": "Patrick Robert Miller (Iinkognit0)",
       "status": "LICENSE_RECORDED"
+    },
+    {
+      "id": "K501_INFORMATION_ARTIFACT_PAIR_SCHEMA_1798808889",
+      "paths": [
+        "K501_LIBRARY/VALIDATION/K501_INFORMATION_ARTIFACT_PAIR_SCHEMA_v0.1.0.md",
+        "K501_LIBRARY/VALIDATION/K501_INFORMATION_ARTIFACT_PAIR_SCHEMA_v0.1.0.json"
+      ],
+      "license": "CC-BY-4.0",
+      "grantor": "Patrick Robert Miller (Iinkognit0)",
+      "status": "LICENSE_RECORDED"
+    },
+    {
+      "id": "K501_PAIR_VALIDATOR_CODE_1798808889",
+      "paths": [
+        "K501_LIBRARY/VALIDATION/validate_pairs.py",
+        "K501_LIBRARY/VALIDATION/test_pair_validator.py",
+        ".github/workflows/k501-pair-validation.yml"
+      ],
+      "license": "MIT",
+      "grantor": "Patrick Robert Miller (Iinkognit0)",
+      "status": "LICENSE_RECORDED"
     }
   ],
   "explicit_non_grants": [

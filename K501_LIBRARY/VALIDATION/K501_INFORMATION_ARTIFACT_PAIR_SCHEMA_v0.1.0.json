@@ -1,0 +1,92 @@
+{
+  "schema": "K501_INFORMATION_ARTIFACT_PAIR_SCHEMA/0.1.0",
+  "artifact_id": "K501-INFORMATION-ARTIFACT-PAIR-SCHEMA-1798808889",
+  "version": "0.1.0-draft",
+  "status": [
+    "CANDIDATE",
+    "NON_CANONICAL",
+    "OPEN"
+  ],
+  "operator_time_anchor": 1798808889,
+  "timestamp_utc": "2027-01-01T13:08:09Z",
+  "timestamp_local": "2027-01-01T14:08:09+01:00",
+  "origin": {
+    "type": "HUMAN",
+    "name": "Patrick Robert Miller (Iinkognit0)",
+    "attribution": "PROJECT_ORIGIN_DECLARATION"
+  },
+  "license": "CC-BY-4.0",
+  "grantor": "Patrick Robert Miller (Iinkognit0)",
+  "schema_definition": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "urn:k501:information-artifact-pair:0.1.0",
+    "title": "K501 Information Artifact — Machine Representation",
+    "description": "Baseline shape for the JSON representation of a K501 information artifact. Semantic pair validation is handled separately.",
+    "type": "object",
+    "required": [
+      "schema",
+      "artifact_id",
+      "version",
+      "status",
+      "operator_time_anchor"
+    ],
+    "properties": {
+      "schema": {
+        "type": "string",
+        "minLength": 1
+      },
+      "artifact_id": {
+        "type": "string",
+        "minLength": 1
+      },
+      "version": {
+        "type": "string",
+        "minLength": 1
+      },
+      "status": {
+        "oneOf": [
+          {
+            "type": "string",
+            "minLength": 1
+          },
+          {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          }
+        ]
+      },
+      "operator_time_anchor": {
+        "type": "integer",
+        "minimum": 0
+      },
+      "timestamp_utc": {
+        "type": "string",
+        "format": "date-time"
+      },
+      "timestamp_local": {
+        "type": "string",
+        "format": "date-time"
+      },
+      "license": {
+        "type": "string",
+        "minLength": 1
+      },
+      "grantor": {
+        "type": "string",
+        "minLength": 1
+      },
+      "origin": {
+        "type": "object"
+      },
+      "originator": {
+        "type": "object"
+      }
+    },
+    "additionalProperties": true
+  }
+}

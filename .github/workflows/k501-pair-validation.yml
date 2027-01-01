@@ -1,0 +1,21 @@
+name: K501 Library pair validation
+on:
+  push:
+    branches:
+      - k501-library/stabilization-1798808254
+    paths:
+      - "K501_LIBRARY/**"
+      - "RIGHTS_REGISTER.json"
+      - ".github/workflows/k501-pair-validation.yml"
+jobs:
+  pair-validation:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Unit fixtures
+        run: python -m unittest discover -s K501_LIBRARY/VALIDATION -p "test_*.py" -v
+      - name: Validate repository pairs
+        run: python K501_LIBRARY/VALIDATION/validate_pairs.py --root .
