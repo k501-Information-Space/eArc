@@ -1,0 +1,134 @@
+{
+  "schema": "K501_LIBRARY_PAIR_VALIDATION_001/0.1.0",
+  "artifact_id": "K501-LIBRARY-PAIR-VALIDATION-001-1798808973",
+  "version": "0.1.0-draft",
+  "status": [
+    "CANDIDATE",
+    "NON_CANONICAL",
+    "OPEN"
+  ],
+  "operator_time_anchor": 1798808973,
+  "timestamp_utc": "2027-01-01T13:09:33Z",
+  "timestamp_local": "2027-01-01T14:09:33+01:00",
+  "origin": {
+    "type": "HUMAN",
+    "name": "Patrick Robert Miller (Iinkognit0)",
+    "attribution": "PROJECT_ORIGIN_DECLARATION"
+  },
+  "repository": "k501-Information-Space/eArc",
+  "branch": "k501-library/stabilization-1798808254",
+  "audited_commit": "feb87778c80a218e3b4bdfdc8baf0de56d97dd94",
+  "scope": "Bounded K501_LIBRARY pair validation and repository-level rights-register audit; no merge or canonization.",
+  "observations": {
+    "initial_inventory": {
+      "pairs": 10,
+      "representation_files": 20,
+      "source": "Recursive Git tree readback at audited_commit",
+      "completeness": "BOUND_TO_K501_LIBRARY_TREE_AT_COMMIT"
+    },
+    "pair_identity": {
+      "result": "PASS",
+      "passed": 10,
+      "total": 10
+    },
+    "pair_version": {
+      "result": "PASS",
+      "passed": 10,
+      "total": 10
+    },
+    "pair_status": {
+      "result": "PASS",
+      "passed": 10,
+      "total": 10
+    },
+    "pair_time_anchor": {
+      "result": "PASS",
+      "passed": 10,
+      "total": 10,
+      "method": "Markdown time anchors compared with JSON operator_time_anchor values"
+    },
+    "origin_attribution": {
+      "result": "PASS",
+      "passed": 10,
+      "total": 10,
+      "claim": "Patrick Robert Miller (Iinkognit0) appears in both representations or origin/grantor metadata."
+    },
+    "json_parse": {
+      "result": "PASS",
+      "passed": 10,
+      "total": 10
+    },
+    "rights_register": {
+      "result": "PASS",
+      "covered_paths": 20,
+      "total_paths": 20,
+      "grant_count_before_validation_additions": 18,
+      "duplicate_paths": 0,
+      "grantor": "Patrick Robert Miller (Iinkognit0)",
+      "scope": "Exact path grants only."
+    },
+    "json_internal_references": {
+      "result": "PASS",
+      "unique_references": 20,
+      "resolved": 20,
+      "unresolved": 0,
+      "scope": "K501_LIBRARY file references extracted from the ten existing JSON representations."
+    },
+    "semantic_consistency": {
+      "result": "OPEN",
+      "state": "HUMAN_REVIEW_REQUIRED",
+      "note": "No general semantic-equivalence validator or complete human claim-by-claim review is asserted."
+    },
+    "hash_integrity": {
+      "result": "DEFERRED_BY_OPERATOR",
+      "note": "No SHA-256 values were calculated or asserted in this phase."
+    },
+    "repository_rights_register_pair": {
+      "result": "OPEN",
+      "path": "RIGHTS_REGISTER.json",
+      "note": "Repository-level register remains JSON-only. Its inclusion or exemption under the K501 information-artifact pairing rule requires a separate scope decision; no companion was created."
+    }
+  },
+  "implementation": {
+    "schema_pair": "K501_LIBRARY/VALIDATION/K501_INFORMATION_ARTIFACT_PAIR_SCHEMA_v0.1.0",
+    "validator": "K501_LIBRARY/VALIDATION/validate_pairs.py",
+    "tests": "K501_LIBRARY/VALIDATION/test_pair_validator.py",
+    "workflow": ".github/workflows/k501-pair-validation.yml",
+    "fixture_tests": {
+      "result": "PASS",
+      "passed": 9,
+      "total": 9,
+      "coverage": [
+        "positive pair",
+        "missing counterpart",
+        "identity mismatch",
+        "status mismatch",
+        "time mismatch",
+        "rights/provenance mismatch",
+        "dangling reference",
+        "semantic-marker mismatch",
+        "semantic-marker parity"
+      ],
+      "execution": "Local Python unittest run in this instance."
+    },
+    "github_actions": {
+      "result": "NOT_OBSERVED",
+      "note": "No workflow run was returned for the implementation commit; no CI PASS is claimed."
+    },
+    "validator_limitations": [
+      "Standard-library structural and metadata checks only.",
+      "Semantic marker checks are optional and bounded; not full semantic equivalence.",
+      "Hash gate remains deferred.",
+      "The JSON Schema is recorded; the validator performs a deterministic baseline shape check rather than invoking a full external JSON Schema engine."
+    ]
+  },
+  "post_audit_changes": {
+    "implementation_commit": "feb87778c80a218e3b4bdfdc8baf0de56d97dd94",
+    "schema_pair_added": true,
+    "validation_report_pair_added_by_this_commit": true,
+    "current_index": "K501_LIBRARY/INDEX/K501_LIBRARY_INDEX_v0.1.0 remains the historical 20-path bounded snapshot and was not overwritten or silently refreshed."
+  },
+  "overall": "OPEN",
+  "canonicality": "NOT_ESTABLISHED",
+  "merge_to_main": false
+}
