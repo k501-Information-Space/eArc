@@ -104,20 +104,34 @@ def validate_pair(md_path, json_path, root, rights, semantic_markers=None):
     if md_status and norm(md_status) != norm(j_status): errors.append("PAIR_STATUS_MISMATCH")
     origin = json_grantor(obj)
     if origin and origin not in md: errors.append("PAIR_ORIGINATOR_MISMATCH")
-    license_id = json_license(obj)
-    if license_id == "CC-BY-4.0":
-        if not re.search(r"CC\s*BY\s*4\.0|CC-BY-4.0", md, re.I):
-            warnings.append("PAIR_LICENSE_NOT_DECLARED_IN_MD")
-    elif license_id == "MIT" and not re.search(r"\bMIT\b", md):
-        warnings.append("PAIR_LICENSE_NOT_DECLARED_IN_MD")
     rel_md = Path(md_path).relative_to(root).as_posix()
     rel_json = Path(json_path).relative_to(root).as_posix()
-    for rel in (rel_md, rel_json):
-        grant = rights.get(rel)
-        if not grant: errors.append("RIGHTS_GRANT_MISSING:" + rel)
+    pair_grants = {rel: rights.get(rel) for rel in (rel_md, rel_json)}
+    for rel, grant in pair_grants.items():
+        if not grant:
+            errors.append("RIGHTS_GRANT_MISSING:" + rel)
+    origin = json_grantor(obj)
+    if origin and origin not in md:
+        errors.append("PAIR_ORIGINATOR_MISMATCH")
+    license_id = json_license(obj)
+    if license_id is None:
+        registered = {g.get("license") for g in pair_grants.values() if g}
+        if len(registered) == 1:
+            license_id = next(iter(registered))
+            warnings.append("PAIR_LICENSE_NOT_DECLARED_IN_JSON")
         else:
-            if grant.get("license") != license_id: errors.append("RIGHTS_LICENSE_MISMATCH:" + rel)
-            if origin and grant.get("grantor") != origin: errors.append("RIGHTS_GRANTOR_MISMATCH:" + rel)
+            errors.append("RIGHTS_LICENSE_UNRESOLVED")
+    if license_id == "CC-BY-4.0":
+        if not re.search(r"CC\\s*BY\\s*4\\.0|CC-BY-4.0", md, re.I):
+            warnings.append("PAIR_LICENSE_NOT_DECLARED_IN_MD")
+    elif license_id == "MIT" and not re.search(r"\\bMIT\\b", md):
+        warnings.append("PAIR_LICENSE_NOT_DECLARED_IN_MD")
+    for rel, grant in pair_grants.items():
+        if grant:
+            if grant.get("license") != license_id:
+                errors.append("RIGHTS_LICENSE_MISMATCH:" + rel)
+            if origin and grant.get("grantor") != origin:
+                errors.append("RIGHTS_GRANTOR_MISMATCH:" + rel)
     combined = md + "\n" + json.dumps(obj, ensure_ascii=False)
     for ref in sorted(set(re.findall(r"K501_LIBRARY/[A-Za-z0-9_./-]+\.(?:md|json)", combined))):
         if not (root / ref).is_file(): errors.append("DANGLING_REFERENCE:" + ref)

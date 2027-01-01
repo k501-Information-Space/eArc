@@ -49,6 +49,12 @@ class PairValidatorTests(unittest.TestCase):
         self.assertIn("PAIR_LICENSE_NOT_DECLARED_IN_MD",result["warnings"])
         self.assertEqual(result["metadata_gate"],"OPEN")
         self.assertEqual(result["structural_gate"],"PASS")
+    def test_license_declaration_gap_in_json_is_warning(self):
+        self.obj.pop("license")
+        result=self.run_pair()
+        self.assertIn("PAIR_LICENSE_NOT_DECLARED_IN_JSON",result["warnings"])
+        self.assertEqual(result["metadata_gate"],"OPEN")
+        self.assertEqual(result["structural_gate"],"PASS")
     def test_rights_license_mismatch(self):
         self.rights["K501_LIBRARY/fixture.md"]["license"]="MIT"
         self.assertIn("RIGHTS_LICENSE_MISMATCH:K501_LIBRARY/fixture.md",self.run_pair()["errors"])
