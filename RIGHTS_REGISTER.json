@@ -186,6 +186,26 @@
       "license": "MIT",
       "grantor": "Patrick Robert Miller (Iinkognit0)",
       "status": "LICENSE_RECORDED"
+    },
+    {
+      "id": "K501_LIBRARY_GATEWAY_1798808451",
+      "paths": [
+        "K501_LIBRARY/GATEWAY/K501_LIBRARY_GATEWAY_v0.1.0.md",
+        "K501_LIBRARY/GATEWAY/K501_LIBRARY_GATEWAY_v0.1.0.json"
+      ],
+      "license": "CC-BY-4.0",
+      "grantor": "Patrick Robert Miller (Iinkognit0)",
+      "status": "LICENSE_RECORDED"
+    },
+    {
+      "id": "K501_LIBRARY_INDEX_1798808451",
+      "paths": [
+        "K501_LIBRARY/INDEX/K501_LIBRARY_INDEX_v0.1.0.md",
+        "K501_LIBRARY/INDEX/K501_LIBRARY_INDEX_v0.1.0.json"
+      ],
+      "license": "CC-BY-4.0",
+      "grantor": "Patrick Robert Miller (Iinkognit0)",
+      "status": "LICENSE_RECORDED"
     }
   ],
   "explicit_non_grants": [
