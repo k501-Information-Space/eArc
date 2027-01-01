@@ -1,0 +1,95 @@
+{
+  "schema": "K501_INFORMATION_ARTIFACT_PAIR_CONTRACT/0.1.0",
+  "artifact_id": "K501-INFORMATION-ARTIFACT-PAIR-CONTRACT-1798808356",
+  "version": "0.1.0-draft",
+  "status": [
+    "CANDIDATE",
+    "NON_CANONICAL",
+    "OPEN"
+  ],
+  "operator_time_anchor": 1798808356,
+  "timestamp_utc": "2027-01-01T12:59:16Z",
+  "timestamp_local": "2027-01-01T13:59:16+01:00",
+  "origin": {
+    "type": "HUMAN",
+    "name": "Patrick Robert Miller (Iinkognit0)",
+    "attribution": "PROJECT_ORIGIN_DECLARATION"
+  },
+  "normative_basis": {
+    "principle": "ONE_INFORMATION_OBJECT_TWO_REPRESENTATIONS",
+    "operator_confirmation_date": "2027-01-01",
+    "historical_wording_boundary": "The current universal formulation is operator-confirmed on 2027-01-01. Earlier paired Gateway/Index practice is historical evidence; do not retroactively assign this exact universal wording to an earlier date without source proof."
+  },
+  "scope": {
+    "applies_to": "K501 information artifacts and records",
+    "included_classes": [
+      "GATEWAY",
+      "NAMESPACE_INDEX",
+      "ENTRY_POINT",
+      "OPERATING_MEMORY",
+      "STATE_ANCHOR",
+      "STATE_SNAPSHOT",
+      "ARCHITECTURE_SPECIFICATION",
+      "DEFINITION",
+      "DEEPREAD_REPORT",
+      "RECONSTRUCTION_INDEX",
+      "REGISTER",
+      "OTHER_INFORMATION_RECORD"
+    ],
+    "required_representations": [
+      "MARKDOWN_HUMAN_READABLE",
+      "JSON_MACHINE_READABLE"
+    ],
+    "rule": "Each in-scope information artifact has one shared artifact identity represented by one Markdown and one JSON representation.",
+    "exclusions": [
+      "Executable source code and binary payloads are not information artifacts solely by being files; any associated descriptive record remains in scope."
+    ],
+    "exception_policy": "No single-format exception is implicit. Any exception requires an explicit source-scoped record with reason, authority, scope and status."
+  },
+  "pair_identity": {
+    "shared_fields": [
+      "artifact_id",
+      "version",
+      "status",
+      "operator_time_anchor",
+      "scope",
+      "origin_and_provenance",
+      "source_references",
+      "relationships",
+      "authority_boundary",
+      "rights_and_license_claims",
+      "conflicts_and_open_items"
+    ],
+    "representation_specific_fields": [
+      "representation_format",
+      "presentation_structure"
+    ],
+    "byte_equality": "NOT_REQUIRED",
+    "semantic_equivalence": "REQUIRED",
+    "pair_identity_rule": "The Markdown and JSON representations describe the same underlying information object; neither is an independent competing source of truth."
+  },
+  "validation_contract": {
+    "gates": [
+      "PAIR_IDENTITY",
+      "PAIR_METADATA_CONSISTENCY",
+      "PAIR_SEMANTIC_CONSISTENCY",
+      "PAIR_REFERENCE_INTEGRITY",
+      "PAIR_HASH_INTEGRITY"
+    ],
+    "pass_rule": "PASS only when every required gate is independently supported by recorded evidence.",
+    "hash_rule": "Hash each representation's exact bytes independently; record algorithm, digest, byte length, encoding and source revision externally. A hash does not prove semantic equivalence, authorship, authority or rights.",
+    "json_rule": "JSON syntax validation is necessary but does not prove schema conformance or semantic pair consistency.",
+    "markdown_rule": "Markdown parsing/readability does not prove completeness or semantic equivalence."
+  },
+  "lifecycle": {
+    "legacy": "Existing single-format records are inventoried as legacy pair gaps; do not silently rewrite or retroactively classify their history.",
+    "successor": "New successors must be emitted as a pair. Corrections create new versioned records or explicit companion representations; historical source bytes remain preserved.",
+    "missing_partner": "Record MISSING_MD or MISSING_JSON and keep the pair OPEN until the missing representation is supplied and validated.",
+    "conflict": "Any material disagreement between representations is PAIR_MISMATCH / OPEN; do not select one silently."
+  },
+  "validation_implementation": "NOT_IMPLEMENTED",
+  "executable_schema": "NOT_DEFINED",
+  "canonicality": "NOT_ESTABLISHED",
+  "license": "CC-BY-4.0",
+  "grantor": "Patrick Robert Miller (Iinkognit0)"
+}
