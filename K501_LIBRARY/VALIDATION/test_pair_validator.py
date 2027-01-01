@@ -51,6 +51,7 @@ class PairValidatorTests(unittest.TestCase):
         self.assertEqual(result["structural_gate"],"PASS")
     def test_license_declaration_gap_in_json_is_warning(self):
         self.obj.pop("license")
+        self.js.write_text(json.dumps(self.obj),encoding="utf-8")
         result=self.run_pair()
         self.assertIn("PAIR_LICENSE_NOT_DECLARED_IN_JSON",result["warnings"])
         self.assertEqual(result["metadata_gate"],"OPEN")

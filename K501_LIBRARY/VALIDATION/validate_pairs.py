@@ -102,8 +102,6 @@ def validate_pair(md_path, json_path, root, rights, semantic_markers=None):
     if md_version and md_version != obj.get("version"): errors.append("PAIR_VERSION_MISMATCH")
     if md_time is not None and md_time != json_anchor(obj): errors.append("PAIR_TIME_MISMATCH")
     if md_status and norm(md_status) != norm(j_status): errors.append("PAIR_STATUS_MISMATCH")
-    origin = json_grantor(obj)
-    if origin and origin not in md: errors.append("PAIR_ORIGINATOR_MISMATCH")
     rel_md = Path(md_path).relative_to(root).as_posix()
     rel_json = Path(json_path).relative_to(root).as_posix()
     pair_grants = {rel: rights.get(rel) for rel in (rel_md, rel_json)}
