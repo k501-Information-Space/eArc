@@ -4,7 +4,7 @@
 Checks bounded structure and declared metadata. It does not claim full
 natural-language semantic equivalence or byte-integrity verification.
 """
-from pathlib import Path
+# Legacy missing license declarations are surfaced as OPEN warnings; registered\n# license or grantor mismatches remain hard validation errors.\nfrom pathlib import Path
 import argparse, json, re, sys
 
 REQUIRED = ("schema", "artifact_id", "version", "status", "operator_time_anchor")
