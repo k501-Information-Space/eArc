@@ -43,6 +43,15 @@ class PairValidatorTests(unittest.TestCase):
     def test_dangling_reference(self):
         self.md.write_text(self.md_text+" K501_LIBRARY/MISSING.md")
         self.assertIn("DANGLING_REFERENCE:K501_LIBRARY/MISSING.md",self.run_pair()["errors"])
+    def test_license_declaration_gap_is_warning(self):
+        self.md.write_text(self.md_text.replace("CC BY 4.0",""))
+        result=self.run_pair()
+        self.assertIn("PAIR_LICENSE_NOT_DECLARED_IN_MD",result["warnings"])
+        self.assertEqual(result["metadata_gate"],"OPEN")
+        self.assertEqual(result["structural_gate"],"PASS")
+    def test_rights_license_mismatch(self):
+        self.rights["K501_LIBRARY/fixture.md"]["license"]="MIT"
+        self.assertIn("RIGHTS_LICENSE_MISMATCH:K501_LIBRARY/fixture.md",self.run_pair()["errors"])
     def test_semantic_marker_mismatch(self):
         self.md.write_text(self.md_text.replace("SEMANTIC_MARKER",""))
         result=self.run_pair(["SEMANTIC_MARKER"])
