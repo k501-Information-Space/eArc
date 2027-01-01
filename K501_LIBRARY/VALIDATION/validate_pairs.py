@@ -104,9 +104,9 @@ def validate_pair(md_path, json_path, root, rights, semantic_markers=None):
     if origin and origin not in md: errors.append("PAIR_ORIGINATOR_MISMATCH")
     license_id = json_license(obj)
     if license_id == "CC-BY-4.0":
-        if not re.search(r"CC\\s*BY\\s*4\\.0|CC-BY-4.0", md, re.I):
+        if not re.search(r"CC\s*BY\s*4\.0|CC-BY-4.0", md, re.I):
             warnings.append("PAIR_LICENSE_NOT_DECLARED_IN_MD")
-    elif license_id == "MIT" and not re.search(r"\\bMIT\\b", md):
+    elif license_id == "MIT" and not re.search(r"\bMIT\b", md):
         warnings.append("PAIR_LICENSE_NOT_DECLARED_IN_MD")
     rel_md = Path(md_path).relative_to(root).as_posix()
     rel_json = Path(json_path).relative_to(root).as_posix()
