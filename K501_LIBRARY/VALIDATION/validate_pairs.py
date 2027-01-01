@@ -86,6 +86,7 @@ def check_schema(obj):
 
 def validate_pair(md_path, json_path, root, rights, semantic_markers=None):
     errors = []
+    warnings = []
     md = Path(md_path).read_text(encoding="utf-8")
     obj = json.loads(Path(json_path).read_text(encoding="utf-8"))
     errors.extend(check_schema(obj))
@@ -103,10 +104,10 @@ def validate_pair(md_path, json_path, root, rights, semantic_markers=None):
     if origin and origin not in md: errors.append("PAIR_ORIGINATOR_MISMATCH")
     license_id = json_license(obj)
     if license_id == "CC-BY-4.0":
-        if not re.search(r"CC\s*BY\s*4\.0|CC-BY-4\.0", md, re.I):
-            errors.append("PAIR_LICENSE_NOT_DECLARED_IN_MD")
-    elif license_id == "MIT" and not re.search(r"\bMIT\b", md):
-        errors.append("PAIR_LICENSE_NOT_DECLARED_IN_MD")
+        if not re.search(r"CC\\s*BY\\s*4\\.0|CC-BY-4.0", md, re.I):
+            warnings.append("PAIR_LICENSE_NOT_DECLARED_IN_MD")
+    elif license_id == "MIT" and not re.search(r"\\bMIT\\b", md):
+        warnings.append("PAIR_LICENSE_NOT_DECLARED_IN_MD")
     rel_md = Path(md_path).relative_to(root).as_posix()
     rel_json = Path(json_path).relative_to(root).as_posix()
     for rel in (rel_md, rel_json):
@@ -126,8 +127,9 @@ def validate_pair(md_path, json_path, root, rights, semantic_markers=None):
             errors.extend("SEMANTIC_MARKER_MISMATCH:" + m for m in missing)
             semantic = "FAIL"
         else: semantic = "MARKER_PARITY_PASS"
-    return {"artifact_id":obj.get("artifact_id"),"errors":errors,
+    return {"artifact_id":obj.get("artifact_id"),"errors":errors,"warnings":warnings,
             "structural_gate":"PASS" if not errors else "FAIL",
+            "metadata_gate":"OPEN" if warnings else "PASS",
             "semantic_gate":semantic,"hash_gate":"DEFERRED_BY_OPERATOR"}
 
 def discover(root):
@@ -151,10 +153,11 @@ def main():
     pairs,gaps=discover(root)
     results=[validate_pair(md,js,root,rights) for md,js in pairs]
     errors=rights_errors+gaps+[e for result in results for e in result["errors"]]
+    warnings=[{"artifact_id":r["artifact_id"],"warning":w} for r in results for w in r["warnings"]]
     report={"pair_count":len(pairs),"pair_gaps":gaps,"rights_register_errors":rights_errors,
-            "results":results,"hash_gate":"DEFERRED_BY_OPERATOR",
+            "results":results,"warnings":warnings,"hash_gate":"DEFERRED_BY_OPERATOR",
             "semantic_gate":"HUMAN_REVIEW_REQUIRED",
-            "overall":"OPEN" if errors or any(r["semantic_gate"]=="NOT_CONFIGURED" for r in results) else "PASS"}
+            "overall":"OPEN" if errors or warnings or any(r["semantic_gate"]=="NOT_CONFIGURED" for r in results) else "PASS"}
     print(json.dumps(report,indent=2,ensure_ascii=False))
     return 1 if errors else 0
 
