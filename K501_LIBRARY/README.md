@@ -1,15 +1,17 @@
-# K501 Library — Foundation
+# K501 Library — Foundation and Current Namespace Map
 
 **Artifact ID:** `K501-LIBRARY-FOUNDATION-1798804093`  
-**Version:** `0.1.0-draft`  
+**Version:** `0.1.1-draft`  
 **State:** `CANDIDATE / NON_CANONICAL / OPEN`  
 **Repository:** `k501-Information-Space/eArc`  
 **Namespace:** `K501_LIBRARY/`  
-**Operator time anchor:** `1798804093` — 2027-01-01T11:48:13Z / 2027-01-01T12:48:13+01:00
+**Operator time anchor:** `1798809737` — 2027-01-01T13:22:17Z / 2027-01-01T14:22:17+01:00  
+**Human project-origin attribution:** Patrick Robert Miller (Iinkognit0)  
+**License:** CC BY 4.0
 
-## Purpose
+## Purpose and scope
 
-`K501_LIBRARY/` is a bounded, structured reference namespace within the neutral eArc development archive. Its initial scope is the definition of K501, K501 Information Space, K501 Library, eArc, K501-AIONARC and the foundational navigation and provenance concepts needed to keep those terms distinct.
+`K501_LIBRARY/` is a bounded, structured reference namespace within the neutral eArc development archive. It contains curated definitions, specifications, architecture models, navigation entrypoints, indexes and validation records for the K501 Information Space.
 
 This namespace is not the entirety of the K501 Information Space, not a mirror of private conversations, and not a bulk import target for every DeepRead, workspace, package, archive or personal item. Admission is selective, source-bound and rights-aware.
 
@@ -21,20 +23,32 @@ This namespace is not the entirety of the K501 Information Space, not a mirror o
 - **eArc** is the neutral development archive. Its repository-level authority and canonical authority are `NONE`.
 - **K501-AIONARC** is an established K501 system identity and a separately versioned project/repository. It is not a synonym for K501 Library or eArc.
 
-## Initial namespace map
+## Current namespace map
 
-| Path | Intended role | State |
+The following states were checked against the repository tree at the audited branch head immediately before this README update. “Created” means the path exists; it does not imply semantic completion, validation closure or canonical status.
+
+| Path | Role | Observed state |
 |---|---|---|
-| `DEFINITIONS/` | Controlled terms and definitions | Initial documents created |
-| `SPECIFICATION/` | Human-readable architecture and boundary specifications | Initial document created |
-| `ARCHITECTURE/` | Machine-readable architecture model artefacts | Initial model created |
-| `GATEWAY/` | Future navigation entrypoints | Not created |
-| `INDEX/` | Future bounded inventory/navigation records | Not created |
-| `DEEPREAD_INDEX/` | Future source-grounded DeepRead projections and references | Not created |
-| `STATE/` | Future explicitly scoped state projections | Not created |
-| `VALIDATION/` | Future validation evidence and reports | Not created |
+| `DEFINITIONS/` | Controlled terms and definitions | Created |
+| `SPECIFICATION/` | Human-readable architecture and boundary specifications | Created |
+| `ARCHITECTURE/` | Human- and machine-readable architecture model artefacts | Created |
+| `GATEWAY/` | Human- and machine-readable navigation entrypoints | Created — v0.1.0-draft |
+| `INDEX/` | Bounded path inventory and navigation records | Created — v0.1.0-draft; 20 entries, explicitly non-exhaustive |
+| `VALIDATION/` | Pair contract, schema, validator, tests and validation reports | Created — validation remains partially OPEN |
+| `DEEPREAD_INDEX/` | Source-grounded DeepRead projections and references | Not created in this namespace |
+| `STATE/` | Explicitly scoped state projections | Not created in this namespace |
 
-The table describes intended roles; it does not assert that the future paths already exist.
+This table supersedes the initial namespace map in version 0.1.0, which recorded Gateway, Index and Validation as future paths. That earlier statement was accurate only for its original observation point; it is not the current directory state.
+
+## Navigation entrypoints
+
+- [Library Gateway — Markdown](GATEWAY/K501_LIBRARY_GATEWAY_v0.1.0.md) / [JSON](GATEWAY/K501_LIBRARY_GATEWAY_v0.1.0.json) — navigation-only entrypoint.
+- [Library Index — Markdown](INDEX/K501_LIBRARY_INDEX_v0.1.0.md) / [JSON](INDEX/K501_LIBRARY_INDEX_v0.1.0.json) — bounded 20-path snapshot; not a recursive completeness claim.
+- [Information Artifact Pair Contract — Markdown](SPECIFICATION/K501_INFORMATION_ARTIFACT_PAIR_CONTRACT_v0.1.0.md) / [JSON](SPECIFICATION/K501_INFORMATION_ARTIFACT_PAIR_CONTRACT_v0.1.0.json) — MD/JSON pairing requirements.
+- [Pair Validation 001 — Markdown](VALIDATION/K501_LIBRARY_PAIR_VALIDATION_001_v0.1.1.md) / [JSON](VALIDATION/K501_LIBRARY_PAIR_VALIDATION_001_v0.1.1.json) — latest recorded bounded validation report.
+- [Pair schema](VALIDATION/K501_INFORMATION_ARTIFACT_PAIR_SCHEMA_v0.1.0.json), [validator](VALIDATION/validate_pairs.py), [fixture tests](VALIDATION/test_pair_validator.py).
+
+The Gateway and Index are navigation aids. Neither grants authority, changes a gate or proves completeness. The Index remains the original bounded snapshot until a separately authorized successor is created.
 
 ## Source and derivative policy
 
@@ -66,7 +80,7 @@ See the repository's `LICENSE`, `LICENSE-CONTENT` and `RIGHTS_REGISTER.json` for
 
 ## Authority and lifecycle
 
-This namespace is a candidate reference structure inside eArc. It does not create eArc authority, does not establish a K501 canonical gate, and does not change the status of any existing source. All documents in this initial set are `0.1.0-draft`, non-canonical and open to review.
+This namespace is a candidate reference structure inside eArc. It does not create eArc authority, does not establish a K501 canonical gate, and does not change the status of any existing source. All documents remain subject to their own version, provenance, rights and validation records. The latest pair-validation report is still `OPEN`; structural success is not semantic equivalence or canonical admission.
 
 K501 :: PROOF_BEFORE_STATE  
 K501 :: RECONSTRUCT_BEFORE_EXTEND  
