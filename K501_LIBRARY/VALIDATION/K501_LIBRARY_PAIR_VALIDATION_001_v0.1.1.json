@@ -1,0 +1,122 @@
+{
+  "schema": "K501_LIBRARY_PAIR_VALIDATION_001/0.1.1",
+  "artifact_id": "K501-LIBRARY-PAIR-VALIDATION-001-1798808973",
+  "version": "0.1.1-draft",
+  "status": [
+    "CANDIDATE",
+    "NON_CANONICAL",
+    "OPEN"
+  ],
+  "operator_time_anchor": 1798809367,
+  "timestamp_utc": "2027-01-01T13:16:07Z",
+  "timestamp_local": "2027-01-01T14:16:07+01:00",
+  "origin": {
+    "type": "HUMAN",
+    "name": "Patrick Robert Miller (Iinkognit0)",
+    "attribution": "PROJECT_ORIGIN_DECLARATION"
+  },
+  "license": "CC-BY-4.0",
+  "grantor": "Patrick Robert Miller (Iinkognit0)",
+  "repository": "k501-Information-Space/eArc",
+  "branch": "k501-library/stabilization-1798808254",
+  "audited_commit": "9e916aa0255b476014b65e05a08736aa0bde8c4f",
+  "supersedes": "K501_LIBRARY_PAIR_VALIDATION_001/0.1.0",
+  "scope": "Bounded K501_LIBRARY pair validation and repository-level rights-register boundary; no merge or canonization.",
+  "github_actions": {
+    "workflow": "K501 Library pair validation",
+    "run_id": 53143678361,
+    "run_number": 10,
+    "conclusion": "success",
+    "commit": "9e916aa0255b476014b65e05a08736aa0bde8c4f",
+    "job": "pair-validation",
+    "steps": {
+      "unit_fixtures": "success",
+      "repository_pair_validation": "success"
+    }
+  },
+  "results": {
+    "discovered_pairs": 12,
+    "missing_counterparts": 0,
+    "structural_gate": {
+      "result": "PASS",
+      "passed": 12,
+      "total": 12,
+      "hard_errors": 0
+    },
+    "metadata_gate": {
+      "result": "OPEN",
+      "passed": 10,
+      "open": 2,
+      "warnings": [
+        {
+          "artifact_id": "K501-LIBRARY-GATEWAY-1798808451",
+          "warning": "PAIR_LICENSE_NOT_DECLARED_IN_MD"
+        },
+        {
+          "artifact_id": "K501-LIBRARY-PAIR-VALIDATION-001-1798808973",
+          "warning": "PAIR_LICENSE_NOT_DECLARED_IN_JSON"
+        },
+        {
+          "artifact_id": "K501-LIBRARY-PAIR-VALIDATION-001-1798808973",
+          "warning": "PAIR_LICENSE_NOT_DECLARED_IN_MD"
+        }
+      ]
+    },
+    "rights_register": {
+      "result": "PASS",
+      "errors": 0,
+      "grant_count_before_this_report": "21",
+      "note": "Exact path grants resolve for all discovered K501_LIBRARY pairs; no duplicate grant paths were reported by the validator."
+    },
+    "semantic_gate": {
+      "result": "OPEN",
+      "state": "NOT_CONFIGURED",
+      "note": "The optional semantic-marker fixture is not a general semantic-equivalence engine; human claim-by-claim review remains required."
+    },
+    "hash_gate": {
+      "result": "DEFERRED_BY_OPERATOR",
+      "note": "No SHA-256 values were calculated or asserted."
+    },
+    "root_rights_register_pair": {
+      "result": "OPEN",
+      "path": "RIGHTS_REGISTER.json",
+      "note": "Repository-level rights register remains JSON-only; separate scope decision required. No companion created."
+    }
+  },
+  "fixture_tests": {
+    "result": "PASS",
+    "passed": 12,
+    "total": 12,
+    "execution": "GitHub Actions run 53143678361",
+    "cases": [
+      "positive pair",
+      "missing counterpart",
+      "identity mismatch",
+      "status mismatch",
+      "time mismatch",
+      "rights/provenance mismatch",
+      "rights license mismatch",
+      "missing Markdown license declaration warning",
+      "missing JSON license declaration warning",
+      "dangling reference",
+      "semantic-marker mismatch",
+      "semantic-marker parity"
+    ]
+  },
+  "implementation": {
+    "schema": "K501_LIBRARY/VALIDATION/K501_INFORMATION_ARTIFACT_PAIR_SCHEMA_v0.1.0",
+    "validator": "K501_LIBRARY/VALIDATION/validate_pairs.py",
+    "tests": "K501_LIBRARY/VALIDATION/test_pair_validator.py",
+    "workflow": ".github/workflows/k501-pair-validation.yml",
+    "behavior": "Missing license declarations are surfaced as OPEN warnings when exact rights-register grants agree; mismatched rights/license/grantor data remains a hard error."
+  },
+  "preserved_history": {
+    "prior_report": "K501_LIBRARY/VALIDATION/K501_LIBRARY_PAIR_VALIDATION_001.json",
+    "prior_report_note": "Its statement that no workflow run had yet been returned is historically scoped to its creation point; this v0.1.1 records the later run.",
+    "gateway_gap": "The v0.1.0 Gateway Markdown still lacks an explicit license declaration. Its exact CC-BY-4.0 rights-register grant is present; metadata gate remains OPEN.",
+    "index": "K501_LIBRARY/INDEX/K501_LIBRARY_INDEX_v0.1.0 remains the historical bounded 20-path snapshot; it was not overwritten or silently refreshed."
+  },
+  "overall": "OPEN",
+  "canonicality": "NOT_ESTABLISHED",
+  "merge_to_main": false
+}

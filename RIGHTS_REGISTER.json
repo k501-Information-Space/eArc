@@ -237,6 +237,16 @@
       "license": "CC-BY-4.0",
       "grantor": "Patrick Robert Miller (Iinkognit0)",
       "status": "LICENSE_RECORDED"
+    },
+    {
+      "id": "K501_LIBRARY_PAIR_VALIDATION_001_1798809367",
+      "paths": [
+        "K501_LIBRARY/VALIDATION/K501_LIBRARY_PAIR_VALIDATION_001_v0.1.1.md",
+        "K501_LIBRARY/VALIDATION/K501_LIBRARY_PAIR_VALIDATION_001_v0.1.1.json"
+      ],
+      "license": "CC-BY-4.0",
+      "grantor": "Patrick Robert Miller (Iinkognit0)",
+      "status": "LICENSE_RECORDED"
     }
   ],
   "explicit_non_grants": [
