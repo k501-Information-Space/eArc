@@ -129,6 +129,35 @@
       "license": "MIT",
       "grantor": "Patrick Robert Miller (Iinkognit0)",
       "status": "LICENSE_RECORDED"
+    },
+    {
+      "id": "K501_INFORMATION_SPACE_DEFINITION_1798805476",
+      "paths": [
+        "K501_LIBRARY/DEFINITIONS/K501_INFORMATION_SPACE_DEFINITION_v0.1.0.md",
+        "K501_LIBRARY/DEFINITIONS/K501_INFORMATION_SPACE_DEFINITION_v0.1.0.json"
+      ],
+      "license": "CC-BY-4.0",
+      "grantor": "Patrick Robert Miller (Iinkognit0)",
+      "status": "LICENSE_RECORDED"
+    },
+    {
+      "id": "K501_AIONARC_RISA_OVERVIEW_1798805476",
+      "paths": [
+        "K501_LIBRARY/SPECIFICATION/K501_AIONARC_RISA_ARCHITECTURE_OVERVIEW_v0.1.0.md",
+        "K501_LIBRARY/SPECIFICATION/K501_AIONARC_RISA_ARCHITECTURE_OVERVIEW_v0.1.0.json"
+      ],
+      "license": "CC-BY-4.0",
+      "grantor": "Patrick Robert Miller (Iinkognit0)",
+      "status": "LICENSE_RECORDED"
+    },
+    {
+      "id": "K501_INFORMATION_SPACE_ARCHITECTURE_MODEL_1798805476",
+      "paths": [
+        "K501_LIBRARY/ARCHITECTURE/K501_INFORMATION_SPACE_ARCHITECTURE_MODEL_v0.1.0.json"
+      ],
+      "license": "MIT",
+      "grantor": "Patrick Robert Miller (Iinkognit0)",
+      "status": "LICENSE_RECORDED"
     }
   ],
   "explicit_non_grants": [

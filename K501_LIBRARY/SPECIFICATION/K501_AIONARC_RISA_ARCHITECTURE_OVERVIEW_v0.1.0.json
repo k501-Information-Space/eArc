@@ -1,0 +1,244 @@
+{
+  "schema": "K501_AIONARC_RISA_ARCHITECTURE_OVERVIEW/0.1.0",
+  "artifact_id": "K501-AIONARC-RISA-ARCHITECTURE-OVERVIEW-1798805476",
+  "version": "0.1.0-draft",
+  "status": [
+    "CANDIDATE",
+    "NON_CANONICAL",
+    "OPEN"
+  ],
+  "operator_time_anchor": 1798805476,
+  "origin": {
+    "type": "HUMAN",
+    "name": "Patrick Robert Miller (Iinkognit0)",
+    "attribution": "PROJECT_ORIGIN_DECLARATION",
+    "identity_verification": "NOT_PERFORMED"
+  },
+  "source_frame": {
+    "artifact_id": "K501-AIONARC-ARCHITECTURE-STATE-FRAME-001",
+    "version": "1.0.0",
+    "baseline": "FROZEN_BY_OPERATOR_DECLARATION",
+    "implementation_conformance": "OPEN",
+    "canonical_library_admission": "NOT_REGISTERED_IN_SOURCE_FRAME",
+    "F0_F9_gates": "OPEN"
+  },
+  "planes": [
+    "DATA_AND_EVIDENCE",
+    "REGISTRY_AND_CONTROL",
+    "EXECUTION_AND_PERSISTENCE",
+    "HISTORY_AND_RECONSTRUCTION"
+  ],
+  "layers": [
+    {
+      "id": "A0",
+      "role": "Source Adapters"
+    },
+    {
+      "id": "A1",
+      "role": "QAL Archive; immutable frames and ordered PackBlocks; no payload interpretation"
+    },
+    {
+      "id": "A2",
+      "role": "Structural Frame Status; sealed QH56 header bytes"
+    },
+    {
+      "id": "A3",
+      "role": "Typed records with provenance"
+    },
+    {
+      "id": "A4",
+      "role": "QH256 EvidenceDelta mapping or explicit non-mapping"
+    },
+    {
+      "id": "A5",
+      "role": "Pure deterministic QH_STATE_KERNEL state/transition candidate"
+    },
+    {
+      "id": "A6",
+      "role": "QVR1/QPF1 validation and admission eligibility"
+    },
+    {
+      "id": "A7",
+      "role": "Independent GSA projection and GIC evaluation"
+    },
+    {
+      "id": "A8",
+      "role": "Explicit R0/R1/R2/R3 reconstruction result"
+    }
+  ],
+  "registers": [
+    {
+      "id": "DIRECTORY_REGISTER",
+      "role": "Source-scoped locators and listing observations; not stable object identity"
+    },
+    {
+      "id": "OBJECT_IDENTITY_REGISTER",
+      "role": "Stable IDs and evidence-backed identity/distinction relations"
+    },
+    {
+      "id": "ARTIFACT_REGISTER",
+      "role": "Artifact families, immutable versions, formats and schemas"
+    },
+    {
+      "id": "DEEPREAD_REGISTER",
+      "role": "Read events, extent, coverage, warnings and unread ranges"
+    },
+    {
+      "id": "INTEGRITY_REGISTER",
+      "role": "Digest scope and verification events; not semantic truth"
+    },
+    {
+      "id": "PROVENANCE_AND_RIGHTS_REGISTER",
+      "role": "Provenance and object-specific rights records"
+    },
+    {
+      "id": "ROUTE_REGISTRY",
+      "role": "Routes, target refs, locator resolution and freshness"
+    }
+  ],
+  "register_matrix": {
+    "order": [
+      "DIRECTORY_REGISTER",
+      "OBJECT_IDENTITY_REGISTER",
+      "ARTIFACT_REGISTER",
+      "DEEPREAD_REGISTER",
+      "INTEGRITY_REGISTER",
+      "PROVENANCE_AND_RIGHTS_REGISTER",
+      "ROUTE_REGISTRY"
+    ],
+    "rows": [
+      {
+        "owner": "DIRECTORY_REGISTER",
+        "cells": [
+          "SELF",
+          "REF",
+          "NONE",
+          "NONE",
+          "NONE",
+          "NONE",
+          "NONE"
+        ]
+      },
+      {
+        "owner": "OBJECT_IDENTITY_REGISTER",
+        "cells": [
+          "NONE",
+          "SELF",
+          "NONE",
+          "NONE",
+          "NONE",
+          "NONE",
+          "NONE"
+        ]
+      },
+      {
+        "owner": "ARTIFACT_REGISTER",
+        "cells": [
+          "NONE",
+          "REF",
+          "SELF",
+          "NONE",
+          "NONE",
+          "NONE",
+          "NONE"
+        ]
+      },
+      {
+        "owner": "DEEPREAD_REGISTER",
+        "cells": [
+          "NONE",
+          "REF",
+          "REF",
+          "SELF",
+          "NONE",
+          "NONE",
+          "NONE"
+        ]
+      },
+      {
+        "owner": "INTEGRITY_REGISTER",
+        "cells": [
+          "NONE",
+          "REF",
+          "REF",
+          "NONE",
+          "SELF",
+          "NONE",
+          "NONE"
+        ]
+      },
+      {
+        "owner": "PROVENANCE_AND_RIGHTS_REGISTER",
+        "cells": [
+          "NONE",
+          "REF",
+          "REF",
+          "REF",
+          "REF",
+          "SELF",
+          "NONE"
+        ]
+      },
+      {
+        "owner": "ROUTE_REGISTRY",
+        "cells": [
+          "REF",
+          "REF",
+          "REF",
+          "NONE",
+          "NONE",
+          "NONE",
+          "SELF"
+        ]
+      }
+    ],
+    "symbols": {
+      "SELF": "Owns records",
+      "REF": "Explicit reference",
+      "NONE": "No mandatory direct edge, not prohibited"
+    },
+    "counts": {
+      "cells": 49,
+      "self": 7,
+      "ref": 13,
+      "none": 29
+    }
+  },
+  "risa_f0_f9": [
+    "F0 overall architecture and A0-A8",
+    "F1 identity/types/digests/time/crosswalks",
+    "F2 deterministic frame bundle to QAL/QH56",
+    "F3 QH256 mapping and kernel interface",
+    "F4 runtime/QVR1/QPF1/Proof Before State",
+    "F5 durable append-only state-stream persistence",
+    "F6 seven registers and relationship graph",
+    "F7 GSA and GIC",
+    "F8 eArc and historical reconstruction",
+    "F9 integrated conformance/version harmonization"
+  ],
+  "frame_register_mapping": "NOT_DEFINED_AND_NOT_TO_BE_INFERRED",
+  "schema_status": {
+    "REGISTER_SCOPE_JSON": "SCOPE DESCRIPTORS, NOT EXECUTABLE SCHEMAS",
+    "F6_REGISTER_CONTRACT_GRAPH_001": "EXPERIMENTAL MINIMUM-ENVELOPE CANDIDATE",
+    "F6_REGISTRY_ENGINE_002": "SEPARATE EXPERIMENTAL SCHEMA/VALIDATOR CANDIDATE",
+    "canonical_adoption": "OPEN"
+  },
+  "component_versions": [
+    "QH256/2.0",
+    "QH_STATE_KERNEL V1.0.3",
+    "K501-AIONARC v3.5.0",
+    "AIONARC Pipeline 3.0.0-alpha.1",
+    "Proof/Evidence Runtime 0.1.0-alpha.1",
+    "K501-RISA-INTEGRATED-ARCHITECTURE-001 / 0.1.0-draft",
+    "K501-RISA-F1-SHARED-IDENTITY-TYPE-001 / 0.2.0-draft"
+  ],
+  "legal_boundary": {
+    "documentation": "CC-BY-4.0",
+    "software_and_code": "MIT",
+    "software_architecture": "MIT",
+    "equations_and_algorithms": "SOURCE_SPECIFIC_LEGAL_REVIEW_OPEN",
+    "third_party": "SOURCE_SPECIFIC_TERMS_PREVAIL"
+  },
+  "license": "CC-BY-4.0",
+  "grantor": "Patrick Robert Miller (Iinkognit0)"
+}

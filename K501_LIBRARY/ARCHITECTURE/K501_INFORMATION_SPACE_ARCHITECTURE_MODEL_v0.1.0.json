@@ -1,0 +1,138 @@
+{
+  "schema": "K501_INFORMATION_SPACE_ARCHITECTURE_MODEL/0.1.0",
+  "artifact_id": "K501-INFORMATION-SPACE-ARCHITECTURE-MODEL-1798805476",
+  "version": "0.1.0-draft",
+  "status": [
+    "CANDIDATE",
+    "NON_CANONICAL",
+    "OPEN"
+  ],
+  "kind": "MACHINE_READABLE_SOFTWARE_ARCHITECTURE_MODEL",
+  "operator_time_anchor": 1798805476,
+  "origin": {
+    "type": "HUMAN",
+    "name": "Patrick Robert Miller (Iinkognit0)",
+    "attribution": "PROJECT_ORIGIN_DECLARATION"
+  },
+  "copyright": "Copyright (c) 2027 Patrick Robert Miller (Iinkognit0)",
+  "license": "MIT",
+  "nodes": [
+    {
+      "id": "K501"
+    },
+    {
+      "id": "K501_INFORMATION_SPACE"
+    },
+    {
+      "id": "K501_LIBRARY"
+    },
+    {
+      "id": "eArc"
+    },
+    {
+      "id": "K501_AIONARC"
+    },
+    {
+      "id": "RISA_F0_F9"
+    },
+    {
+      "id": "QH256_2_0"
+    },
+    {
+      "id": "QH_STATE_KERNEL_V1_0_3"
+    },
+    {
+      "id": "DIRECTORY_REGISTER"
+    },
+    {
+      "id": "OBJECT_IDENTITY_REGISTER"
+    },
+    {
+      "id": "ARTIFACT_REGISTER"
+    },
+    {
+      "id": "DEEPREAD_REGISTER"
+    },
+    {
+      "id": "INTEGRITY_REGISTER"
+    },
+    {
+      "id": "PROVENANCE_AND_RIGHTS_REGISTER"
+    },
+    {
+      "id": "ROUTE_REGISTRY"
+    }
+  ],
+  "planes": [
+    "DATA_AND_EVIDENCE",
+    "REGISTRY_AND_CONTROL",
+    "EXECUTION_AND_PERSISTENCE",
+    "HISTORY_AND_RECONSTRUCTION"
+  ],
+  "processing_layers": [
+    "A0",
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "A6",
+    "A7",
+    "A8"
+  ],
+  "registers": [
+    "DIRECTORY_REGISTER",
+    "OBJECT_IDENTITY_REGISTER",
+    "ARTIFACT_REGISTER",
+    "DEEPREAD_REGISTER",
+    "INTEGRITY_REGISTER",
+    "PROVENANCE_AND_RIGHTS_REGISTER",
+    "ROUTE_REGISTRY"
+  ],
+  "edges": [
+    {
+      "from": "K501_AIONARC",
+      "relation": "ARCHITECTURAL_MANIFESTATION_OF",
+      "to": "K501_INFORMATION_SPACE"
+    },
+    {
+      "from": "K501_LIBRARY",
+      "relation": "CURATED_REFERENCE_LAYER_FOR",
+      "to": "K501"
+    },
+    {
+      "from": "K501_LIBRARY",
+      "relation": "HOSTED_WITHIN",
+      "to": "eArc"
+    },
+    {
+      "from": "K501_LIBRARY",
+      "relation": "NOT_IDENTICAL_TO",
+      "to": "K501_INFORMATION_SPACE"
+    },
+    {
+      "from": "K501_AIONARC",
+      "relation": "DISTINCT_IDENTITY_FROM",
+      "to": "K501_LIBRARY"
+    },
+    {
+      "from": "RISA_F0_F9",
+      "relation": "INTERNAL_ARCHITECTURE_WORKSTREAM_OF",
+      "to": "K501_AIONARC"
+    }
+  ],
+  "risa_register_matrix_counts": {
+    "cells": 49,
+    "self": 7,
+    "ref": 13,
+    "none": 29
+  },
+  "constraints": [
+    "eArc repository/canonical authority NONE",
+    "K501 Library canonicality NOT ESTABLISHED",
+    "F0-F9 and seven registers are separate axes",
+    "machine_namespace_token UNKNOWN_NOT_INFERRED",
+    "Implementation conformance OPEN"
+  ],
+  "license_scope": "EXACT_PATH_ONLY"
+}

@@ -1,0 +1,76 @@
+{
+  "schema": "K501_INFORMATION_SPACE_DEFINITION/0.1.0",
+  "artifact_id": "K501-INFORMATION-SPACE-DEFINITION-1798805476",
+  "version": "0.1.0-draft",
+  "status": [
+    "CANDIDATE",
+    "NON_CANONICAL",
+    "OPEN"
+  ],
+  "operator_time_anchor": 1798805476,
+  "origin": {
+    "type": "HUMAN",
+    "name": "Patrick Robert Miller (Iinkognit0)",
+    "attribution": "PROJECT_ORIGIN_DECLARATION",
+    "identity_verification": "NOT_PERFORMED"
+  },
+  "definition": "K501 Information Space is the overarching state-centered information domain in which source objects, identities, provenance, relationships, evidence, derived representations and state projections are represented and related so that explicitly scoped states and historical views can be reconstructed from identified inputs, definitions and procedures.",
+  "identity_boundaries": {
+    "K501": "Project/system context; not one repository or implementation.",
+    "K501_INFORMATION_SPACE": "Overarching information domain; not a repository, Library folder or executable.",
+    "K501_LIBRARY": "Curated reference layer; selective admission, not a full data mirror or private-conversation archive.",
+    "eArc": "Neutral development archive; repository_authority NONE; canonical_authority NONE.",
+    "K501_AIONARC": "Established K501 software/system identity; distinct from Library and eArc.",
+    "RISA": "Historical architecture workstream F0-F9; not a standalone product identity.",
+    "QH256_2_0": "Four-valued evidence algebra reference; not a digest algorithm.",
+    "QH_STATE_KERNEL_V1_0_3": "Deterministic state-processing component reference."
+  },
+  "machine_namespace_token": "UNKNOWN_NOT_INFERRED",
+  "rules": [
+    "Source != derivative",
+    "Registry reference != source bytes",
+    "Digest != authorship, truth, authority, permission or semantic equivalence",
+    "State projection != evidence history",
+    "Repository presence != canonical authority",
+    "Names or equal bytes do not establish identity equivalence"
+  ],
+  "state_model": {
+    "state_centered": "Explicitly scoped, typed and time-bound; claim identifies subject, scope, temporal context, profiles, source snapshot and provenance.",
+    "reconstructable": "Declared target regenerated or inspected from retained source bytes/references, schemas, provenance and deterministic procedures; reconstruction level explicit.",
+    "unknown": "Absent, unread, unsupported or unresolved remains UNKNOWN/OPEN, never silently FALSE, zero, empty or PASS."
+  },
+  "source_architecture_baseline": {
+    "artifact_id": "K501-AIONARC-ARCHITECTURE-STATE-FRAME-001",
+    "version": "1.0.0",
+    "baseline": "FROZEN_BY_OPERATOR_DECLARATION",
+    "implementation_conformance": "OPEN",
+    "canonical_library_admission": "NOT_REGISTERED_IN_SOURCE_FRAME"
+  },
+  "invariants": [
+    "PROOF_BEFORE_STATE",
+    "RECONSTRUCT_BEFORE_EXTEND",
+    "OBSERVE_BEFORE_MUTATE",
+    "PURE_LOGIC",
+    "APPEND_ONLY",
+    "NO_DRIFT",
+    "NO_INTERPRETATION",
+    "NO_PHANTOM",
+    "TRACEABILITY_REQUIRED",
+    "TEMPORAL_CONSISTENCY",
+    "CANONICAL_IMMUTABLE",
+    "DERIVED_IS_NOT_CANONICAL",
+    "STRUCTURE_PRECEDES_MEANING",
+    "UNKNOWN_BY_DEFAULT",
+    "DENSIFICATION_WITHOUT_ERASURE",
+    "OPEN_UNTIL_PASS"
+  ],
+  "legal_boundary": {
+    "documentation": "CC-BY-4.0",
+    "software_and_code": "MIT",
+    "software_architecture": "MIT",
+    "equations_and_algorithms": "SOURCE_SPECIFIC_LEGAL_REVIEW_OPEN",
+    "third_party": "SOURCE_SPECIFIC_TERMS_PREVAIL"
+  },
+  "license": "CC-BY-4.0",
+  "grantor": "Patrick Robert Miller (Iinkognit0)"
+}
