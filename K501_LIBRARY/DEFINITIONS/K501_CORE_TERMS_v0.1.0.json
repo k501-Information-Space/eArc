@@ -1,0 +1,128 @@
+{
+  "schema": "K501_CORE_TERMS/0.1.0",
+  "artifact_id": "K501-CORE-TERMS-1798804093",
+  "version": "0.1.0-draft",
+  "status": [
+    "CANDIDATE",
+    "NON_CANONICAL",
+    "OPEN"
+  ],
+  "operator_time_anchor": 1798804093,
+  "originator": {
+    "type": "HUMAN",
+    "name": "Patrick Robert Miller (Iinkognit0)",
+    "attribution_status": "PROJECT_ORIGIN_DECLARATION",
+    "independent_identity_verification": "NOT_PERFORMED"
+  },
+  "terms": [
+    {
+      "term": "K501",
+      "definition": "Named project/system context for information-structuring, provenance, state and implementation work.",
+      "status": "WORKING",
+      "boundary": "Exact global system boundary not fully established."
+    },
+    {
+      "term": "K501 Information Space",
+      "definition": "Structured information domain for source objects, identities, provenance, relationships, derived representations and state projections.",
+      "status": "WORKING",
+      "boundary": "Not synonymous with one repository, eArc, K501 Library or local workspace."
+    },
+    {
+      "term": "K501 Library",
+      "definition": "Curated navigable reference layer for controlled definitions, specifications, source references, indexes and scoped projections.",
+      "status": "WORKING",
+      "boundary": "Selective admission; not a complete dump or private-material mirror.",
+      "authority": "Initial eArc namespace is candidate and non-canonical."
+    },
+    {
+      "term": "eArc",
+      "definition": "Neutral development archive preserving development artefacts and provenance.",
+      "status": "SOURCE_GROUNDED",
+      "repository_authority": "NONE",
+      "canonical_authority": "NONE"
+    },
+    {
+      "term": "K501-AIONARC",
+      "definition": "Established K501 system/project identity represented by a separate repository and versioned specifications/releases.",
+      "status": "SOURCE_GROUNDED",
+      "boundary": "Distinct from K501 Library and eArc."
+    },
+    {
+      "term": "Gateway",
+      "definition": "Bounded navigation entrypoint identifying reading order, routes and scope boundaries.",
+      "non_functions": [
+        "Completeness proof",
+        "Validity proof",
+        "Truth proof",
+        "Canonical authority"
+      ]
+    },
+    {
+      "term": "Index",
+      "definition": "Bounded inventory/navigation representation over an explicit scope and observation time.",
+      "non_functions": [
+        "Automatic recursive inventory",
+        "Automatic completeness proof"
+      ]
+    },
+    {
+      "term": "DeepRead Index",
+      "definition": "Source-grounded traceable projection pointing to selected DeepRead records and summarizing declared scope/findings.",
+      "status": "WORKING",
+      "boundary": "Not a source replacement; does not imply all DeepReads/private records are copied."
+    },
+    {
+      "term": "Source object",
+      "definition": "Exact object received from or identified in an originating context."
+    },
+    {
+      "term": "Derivative",
+      "definition": "Object produced from a source by a declared transformation; must reference parent source and method."
+    },
+    {
+      "term": "Evidence",
+      "definition": "Bounded record of observation, test, execution or verification with method, inputs, outputs, time and scope."
+    },
+    {
+      "term": "Snapshot",
+      "definition": "Time-scoped representation of a defined object/state set; not the live system."
+    },
+    {
+      "term": "Time anchor",
+      "definition": "Timestamp or time identifier attached to a declaration, observation, event or record, retaining clock basis and timezone where available."
+    },
+    {
+      "term": "Canonicality",
+      "definition": "Source- and authority-scoped status; never inferred from filename, hash, path or repository presence."
+    },
+    {
+      "term": "Authority",
+      "definition": "Decision context empowered to make a declaration; eArc authority is NONE."
+    },
+    {
+      "term": "Rights and attribution",
+      "definition": "Exact-object rights registration; descriptive documentation CC-BY-4.0; K501-authored software/code and identified architecture artefacts MIT; third-party terms prevail."
+    }
+  ],
+  "preserved_conflicts": [
+    {
+      "id": "K501_EARC_AUTHORITY_STATEMENT_CONFLICT",
+      "status": "OPEN",
+      "historical_source": "eArc/spec/system/K501_System_Definition.md",
+      "current_neutral_sources": [
+        "eArc/README.md",
+        "eArc/EARC_NEUTRAL_ARCHIVE_MODEL_v1.0.md"
+      ]
+    },
+    {
+      "id": "AIONARC_V3_5_PUBLICATION_STATUS_DIVERGENCE",
+      "status": "OPEN",
+      "sources": [
+        "K501-AIONARC/README.md",
+        "K501-AIONARC/specifications/SYSTEM_SPECIFICATION_v3.5.json"
+      ]
+    }
+  ],
+  "license": "CC-BY-4.0",
+  "grantor": "Patrick Robert Miller (Iinkognit0)"
+}

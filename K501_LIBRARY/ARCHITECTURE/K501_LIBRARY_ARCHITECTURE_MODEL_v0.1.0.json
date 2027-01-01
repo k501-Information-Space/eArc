@@ -1,0 +1,155 @@
+{
+  "schema": "K501_LIBRARY_ARCHITECTURE_MODEL/0.1.0",
+  "artifact_id": "K501-LIBRARY-ARCHITECTURE-MODEL-1798804093",
+  "version": "0.1.0-draft",
+  "status": [
+    "CANDIDATE",
+    "NON_CANONICAL",
+    "OPEN"
+  ],
+  "artifact_kind": "MACHINE_READABLE_ARCHITECTURE_MODEL",
+  "operator_time_anchor": 1798804093,
+  "copyright": "Copyright (c) 2027 Patrick Robert Miller (Iinkognit0)",
+  "originator": {
+    "type": "HUMAN",
+    "name": "Patrick Robert Miller (Iinkognit0)",
+    "attribution_status": "PROJECT_ORIGIN_DECLARATION",
+    "independent_identity_verification": "NOT_PERFORMED"
+  },
+  "license": "MIT",
+  "repository_context": {
+    "repository": "k501-Information-Space/eArc",
+    "path": "K501_LIBRARY/ARCHITECTURE/K501_LIBRARY_ARCHITECTURE_MODEL_v0.1.0.json",
+    "repository_authority": "NONE",
+    "canonical_authority": "NONE"
+  },
+  "nodes": [
+    {
+      "id": "K501",
+      "type": "PROJECT_SYSTEM_CONTEXT"
+    },
+    {
+      "id": "K501_INFORMATION_SPACE",
+      "type": "INFORMATION_DOMAIN"
+    },
+    {
+      "id": "K501_LIBRARY",
+      "type": "CURATED_REFERENCE_LAYER"
+    },
+    {
+      "id": "eArc",
+      "type": "NEUTRAL_DEVELOPMENT_ARCHIVE"
+    },
+    {
+      "id": "K501_AIONARC",
+      "type": "SEPARATE_ESTABLISHED_SYSTEM_IDENTITY"
+    },
+    {
+      "id": "DEFINITIONS",
+      "type": "LIBRARY_LAYER"
+    },
+    {
+      "id": "SPECIFICATION",
+      "type": "LIBRARY_LAYER"
+    },
+    {
+      "id": "ARCHITECTURE_MODEL",
+      "type": "LIBRARY_LAYER"
+    },
+    {
+      "id": "GATEWAY",
+      "type": "FUTURE_LIBRARY_LAYER"
+    },
+    {
+      "id": "INDEX",
+      "type": "FUTURE_LIBRARY_LAYER"
+    },
+    {
+      "id": "DEEPREAD_INDEX",
+      "type": "FUTURE_LIBRARY_LAYER"
+    },
+    {
+      "id": "STATE",
+      "type": "FUTURE_LIBRARY_LAYER"
+    },
+    {
+      "id": "VALIDATION",
+      "type": "FUTURE_LIBRARY_LAYER"
+    }
+  ],
+  "edges": [
+    {
+      "from": "K501_LIBRARY",
+      "to": "eArc",
+      "type": "HOSTED_WITHIN"
+    },
+    {
+      "from": "K501_LIBRARY",
+      "to": "K501",
+      "type": "DOCUMENTS"
+    },
+    {
+      "from": "K501_LIBRARY",
+      "to": "K501_INFORMATION_SPACE",
+      "type": "REFERENCES_NOT_IDENTICAL"
+    },
+    {
+      "from": "K501_AIONARC",
+      "to": "K501",
+      "type": "ASSOCIATED_WITH"
+    },
+    {
+      "from": "K501_AIONARC",
+      "to": "K501_LIBRARY",
+      "type": "SEPARATE_FROM"
+    },
+    {
+      "from": "DEFINITIONS",
+      "to": "K501_LIBRARY",
+      "type": "LAYER_OF"
+    },
+    {
+      "from": "SPECIFICATION",
+      "to": "K501_LIBRARY",
+      "type": "LAYER_OF"
+    },
+    {
+      "from": "ARCHITECTURE_MODEL",
+      "to": "K501_LIBRARY",
+      "type": "LAYER_OF"
+    },
+    {
+      "from": "GATEWAY",
+      "to": "K501_LIBRARY",
+      "type": "FUTURE_LAYER_OF"
+    },
+    {
+      "from": "INDEX",
+      "to": "K501_LIBRARY",
+      "type": "FUTURE_LAYER_OF"
+    },
+    {
+      "from": "DEEPREAD_INDEX",
+      "to": "K501_LIBRARY",
+      "type": "FUTURE_LAYER_OF"
+    },
+    {
+      "from": "STATE",
+      "to": "K501_LIBRARY",
+      "type": "FUTURE_LAYER_OF"
+    },
+    {
+      "from": "VALIDATION",
+      "to": "K501_LIBRARY",
+      "type": "FUTURE_LAYER_OF"
+    }
+  ],
+  "constraints": [
+    "eArc repository_authority NONE",
+    "eArc canonical_authority NONE",
+    "K501_LIBRARY canonicality NOT_ESTABLISHED",
+    "No folder-wide license grants",
+    "No bulk import of private conversations or unreviewed workspaces",
+    "Future layers are not asserted to exist until observed"
+  ]
+}

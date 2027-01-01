@@ -1,0 +1,181 @@
+{
+  "schema": "K501_LIBRARY_ARCHITECTURE_SPECIFICATION/0.1.0",
+  "artifact_id": "K501-LIBRARY-ARCHITECTURE-1798804093",
+  "version": "0.1.0-draft",
+  "status": [
+    "CANDIDATE",
+    "NON_CANONICAL",
+    "OPEN"
+  ],
+  "operator_time_anchor": 1798804093,
+  "placement": {
+    "repository": "k501-Information-Space/eArc",
+    "path": "K501_LIBRARY/",
+    "container_authority": "NEUTRAL_DEVELOPMENT_ARCHIVE",
+    "repository_authority": "NONE",
+    "canonical_authority": "NONE"
+  },
+  "objective": "Definition-first bounded reference namespace; selective admission; preserve identities, provenance, rights and source boundaries.",
+  "layers": [
+    {
+      "id": "DEFINITIONS",
+      "path": "DEFINITIONS/",
+      "role": "Controlled terms, identities and boundary statements",
+      "initial_state": "CREATED"
+    },
+    {
+      "id": "SPECIFICATION",
+      "path": "SPECIFICATION/",
+      "role": "Human-readable architecture and governance boundaries",
+      "initial_state": "CREATED"
+    },
+    {
+      "id": "ARCHITECTURE_MODEL",
+      "path": "ARCHITECTURE/",
+      "role": "Machine-readable architecture artefacts",
+      "initial_state": "CREATED"
+    },
+    {
+      "id": "GATEWAY",
+      "path": "GATEWAY/",
+      "role": "Navigation entrypoint and reading order",
+      "initial_state": "FUTURE_NOT_CREATED"
+    },
+    {
+      "id": "INDEX",
+      "path": "INDEX/",
+      "role": "Bounded inventory with time and coverage limits",
+      "initial_state": "FUTURE_NOT_CREATED"
+    },
+    {
+      "id": "DEEPREAD_INDEX",
+      "path": "DEEPREAD_INDEX/",
+      "role": "Traceable DeepRead references and condensed projections",
+      "initial_state": "FUTURE_NOT_CREATED"
+    },
+    {
+      "id": "STATE",
+      "path": "STATE/",
+      "role": "Scoped state projections",
+      "initial_state": "FUTURE_NOT_CREATED"
+    },
+    {
+      "id": "VALIDATION",
+      "path": "VALIDATION/",
+      "role": "Reproducible checks and bounded evidence",
+      "initial_state": "FUTURE_NOT_CREATED"
+    }
+  ],
+  "entities": [
+    {
+      "id": "K501",
+      "kind": "PROJECT_SYSTEM_CONTEXT",
+      "status": "WORKING_DEFINITION"
+    },
+    {
+      "id": "K501_INFORMATION_SPACE",
+      "kind": "STRUCTURED_INFORMATION_DOMAIN",
+      "status": "WORKING_DEFINITION"
+    },
+    {
+      "id": "K501_LIBRARY",
+      "kind": "CURATED_REFERENCE_LAYER",
+      "status": "CANDIDATE_NON_CANONICAL"
+    },
+    {
+      "id": "eArc",
+      "kind": "NEUTRAL_DEVELOPMENT_ARCHIVE",
+      "repository_authority": "NONE",
+      "canonical_authority": "NONE"
+    },
+    {
+      "id": "K501_AIONARC",
+      "kind": "ESTABLISHED_SEPARATE_SYSTEM_IDENTITY",
+      "repository": "https://github.com/k501-Information-Space/K501-AIONARC"
+    }
+  ],
+  "relationships": [
+    {
+      "from": "K501_LIBRARY",
+      "relation": "curates_definitions_for",
+      "to": "K501"
+    },
+    {
+      "from": "K501_LIBRARY",
+      "relation": "is_reference_layer_within",
+      "to": "eArc"
+    },
+    {
+      "from": "K501_LIBRARY",
+      "relation": "is_not_identical_to",
+      "to": "K501_INFORMATION_SPACE"
+    },
+    {
+      "from": "K501_AIONARC",
+      "relation": "is_separate_identity_from",
+      "to": "K501_LIBRARY"
+    },
+    {
+      "from": "eArc",
+      "relation": "does_not_grant_canonical_authority_to",
+      "to": "K501_LIBRARY"
+    }
+  ],
+  "admission_requirements": [
+    "exact_identity",
+    "version",
+    "source_reference",
+    "originator_declaration",
+    "time_anchor",
+    "hash_and_algorithm_if_available",
+    "exact_rights_state",
+    "privacy_security_review",
+    "source_or_derivative_classification",
+    "conflict_state"
+  ],
+  "invariants": [
+    "APPEND_ONLY",
+    "NO_DRIFT",
+    "NO_PHANTOM",
+    "PROOF_BEFORE_STATE",
+    "RECONSTRUCT_BEFORE_EXTEND",
+    "OBSERVE_BEFORE_MUTATE",
+    "TRACEABILITY_REQUIRED",
+    "UNKNOWN_BY_DEFAULT",
+    "DERIVED_IS_NOT_CANONICAL"
+  ],
+  "non_goals": [
+    "complete_K501_global_authority_model",
+    "universal_node_federation_protocol",
+    "complete_DeepRead_inventory",
+    "full_eArc_reconstruction",
+    "bulk_import_of_private_conversations_or_workspaces"
+  ],
+  "conflicts": [
+    {
+      "id": "K501_EARC_AUTHORITY_STATEMENT_CONFLICT",
+      "status": "OPEN"
+    },
+    {
+      "id": "AIONARC_V3_5_PUBLICATION_STATUS_DIVERGENCE",
+      "status": "OPEN"
+    }
+  ],
+  "licensing": {
+    "documentation": "CC-BY-4.0",
+    "software_and_code": "MIT",
+    "architecture_model_and_implementation_artifacts": "MIT",
+    "grant_scope": "EXACT_OBJECT_PATHS_ONLY",
+    "default_unregistered": "RIGHTS_OPEN",
+    "third_party_terms": "PREVAIL"
+  },
+  "origin": {
+    "originator_type": "HUMAN",
+    "originator_name": "Patrick Robert Miller (Iinkognit0)",
+    "attribution_status": "PROJECT_ORIGIN_DECLARATION",
+    "ai_assistance": "Does not replace or erase human origin attribution.",
+    "independent_identity_verification": "NOT_PERFORMED"
+  },
+  "license": "CC-BY-4.0",
+  "grantor": "Patrick Robert Miller (Iinkognit0)"
+}

@@ -1,0 +1,124 @@
+{
+  "schema": "K501_LIBRARY_FOUNDATION/0.1.0",
+  "artifact_id": "K501-LIBRARY-FOUNDATION-1798804093",
+  "version": "0.1.0-draft",
+  "status": [
+    "CANDIDATE",
+    "NON_CANONICAL",
+    "OPEN"
+  ],
+  "repository": "k501-Information-Space/eArc",
+  "namespace_path": "K501_LIBRARY/",
+  "operator_time_anchor": 1798804093,
+  "timestamp_utc": "2027-01-01T11:48:13Z",
+  "timestamp_local": "2027-01-01T12:48:13+01:00",
+  "origin": {
+    "originator_type": "HUMAN",
+    "originator_name": "Patrick Robert Miller (Iinkognit0)",
+    "attribution_status": "PROJECT_ORIGIN_DECLARATION",
+    "independent_identity_verification": "NOT_PERFORMED",
+    "ai_assistance_policy": "AI assistance does not replace or erase human origin attribution."
+  },
+  "purpose": "Bounded curated definitions and reference namespace; not a complete K501 Information Space mirror or bulk import target.",
+  "identity_boundaries": {
+    "K501": "Named project/system context; complete present-day formal boundary not asserted here.",
+    "K501_Information_Space": "Structured information domain and relationships, identities, provenance and state projections; not identical to one repository.",
+    "K501_Library": "Curated definitions/reference layer; distinct from eArc.",
+    "eArc": "Neutral development archive; repository_authority NONE; canonical_authority NONE.",
+    "K501_AIONARC": "Established K501 system identity and separately versioned project/repository; distinct from K501 Library and eArc."
+  },
+  "namespace_map": [
+    {
+      "path": "DEFINITIONS/",
+      "role": "Controlled terms and definitions",
+      "state": "INITIAL_DOCUMENTS_CREATED"
+    },
+    {
+      "path": "SPECIFICATION/",
+      "role": "Human-readable architecture and boundary specifications",
+      "state": "INITIAL_DOCUMENT_CREATED"
+    },
+    {
+      "path": "ARCHITECTURE/",
+      "role": "Machine-readable architecture model artefacts",
+      "state": "INITIAL_MODEL_CREATED"
+    },
+    {
+      "path": "GATEWAY/",
+      "role": "Future navigation entrypoints",
+      "state": "NOT_CREATED"
+    },
+    {
+      "path": "INDEX/",
+      "role": "Future bounded inventory/navigation records",
+      "state": "NOT_CREATED"
+    },
+    {
+      "path": "DEEPREAD_INDEX/",
+      "role": "Future source-grounded DeepRead projections and references",
+      "state": "NOT_CREATED"
+    },
+    {
+      "path": "STATE/",
+      "role": "Future explicitly scoped state projections",
+      "state": "NOT_CREATED"
+    },
+    {
+      "path": "VALIDATION/",
+      "role": "Future validation evidence and reports",
+      "state": "NOT_CREATED"
+    }
+  ],
+  "invariants": [
+    "Source objects, source declarations, observations, derivatives, interpretations, evidence, snapshots and time anchors remain distinct.",
+    "A hash proves measured byte identity, not authorship, truth, authority, completeness or semantic equivalence.",
+    "No source becomes current or canonical solely by being linked.",
+    "Conflicts remain explicit until reconciled by evidence and authorized decision.",
+    "No folder-wide license grants; exact object paths only."
+  ],
+  "licensing_policy": {
+    "documentation": {
+      "spdx": "CC-BY-4.0",
+      "scope": "Exact descriptive documentation objects registered in RIGHTS_REGISTER.json"
+    },
+    "software_and_code": {
+      "spdx": "MIT",
+      "scope": "Exact K501-authored software/code objects registered in RIGHTS_REGISTER.json"
+    },
+    "architecture": {
+      "spdx": "MIT",
+      "scope": "Exact separately identified architecture model/implementation artefacts registered in RIGHTS_REGISTER.json"
+    },
+    "attribution_required": "Patrick Robert Miller (Iinkognit0)",
+    "default_unregistered_status": "RIGHTS_OPEN",
+    "third_party_terms_precedence": true
+  },
+  "known_conflicts": [
+    {
+      "id": "K501_EARC_AUTHORITY_STATEMENT_CONFLICT",
+      "state": "OPEN",
+      "sources": [
+        "eArc/spec/system/K501_System_Definition.md",
+        "eArc/README.md",
+        "eArc/EARC_NEUTRAL_ARCHIVE_MODEL_v1.0.md"
+      ],
+      "resolution": "Preserve source-context conflict; eArc repository boundary remains neutral."
+    },
+    {
+      "id": "AIONARC_V3_5_PUBLICATION_STATUS_DIVERGENCE",
+      "state": "OPEN",
+      "sources": [
+        "K501-AIONARC/README.md",
+        "K501-AIONARC/specifications/SYSTEM_SPECIFICATION_v3.5.json"
+      ],
+      "resolution": "Preserve differing status statements and their contexts; no silent reconciliation."
+    }
+  ],
+  "authority": {
+    "earc_repository_authority": "NONE",
+    "earc_canonical_authority": "NONE",
+    "namespace_canonicality": "NOT_ESTABLISHED"
+  },
+  "license": "CC-BY-4.0",
+  "grantor": "Patrick Robert Miller (Iinkognit0)"
+}
