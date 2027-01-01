@@ -1,0 +1,105 @@
+{
+  "schema": "K501_LIBRARY_GATEWAY/0.1.0",
+  "artifact_id": "K501-LIBRARY-GATEWAY-1798808451",
+  "version": "0.1.0-draft",
+  "status": [
+    "CANDIDATE",
+    "NON_CANONICAL",
+    "OPEN"
+  ],
+  "operator_time_anchor": 1798808451,
+  "timestamp_utc": "2027-01-01T13:00:51Z",
+  "timestamp_local": "2027-01-01T14:00:51+01:00",
+  "origin": {
+    "type": "HUMAN",
+    "name": "Patrick Robert Miller (Iinkognit0)",
+    "attribution": "PROJECT_ORIGIN_DECLARATION"
+  },
+  "scope": "K501_LIBRARY/ only; curated reference namespace within eArc; not the entire K501 Information Space.",
+  "entrypoints": {
+    "default_human": "K501_LIBRARY/README.md",
+    "default_machine": "K501_LIBRARY/README.json",
+    "human_gateway": "K501_LIBRARY/GATEWAY/K501_LIBRARY_GATEWAY_v0.1.0.md",
+    "machine_gateway": "K501_LIBRARY/GATEWAY/K501_LIBRARY_GATEWAY_v0.1.0.json",
+    "human_index": "K501_LIBRARY/INDEX/K501_LIBRARY_INDEX_v0.1.0.md",
+    "machine_index": "K501_LIBRARY/INDEX/K501_LIBRARY_INDEX_v0.1.0.json"
+  },
+  "routes": [
+    {
+      "route_id": "start",
+      "human_target": "K501_LIBRARY/README.md",
+      "machine_target": "K501_LIBRARY/README.json",
+      "purpose": "Foundation, identity boundaries and scope."
+    },
+    {
+      "route_id": "definitions",
+      "human_target": "K501_LIBRARY/DEFINITIONS/K501_CORE_TERMS_v0.1.0.md",
+      "machine_target": "K501_LIBRARY/DEFINITIONS/K501_CORE_TERMS_v0.1.0.json",
+      "related": [
+        "K501_LIBRARY/DEFINITIONS/K501_INFORMATION_SPACE_DEFINITION_v0.1.0.md",
+        "K501_LIBRARY/DEFINITIONS/K501_INFORMATION_SPACE_DEFINITION_v0.1.0.json"
+      ],
+      "purpose": "Controlled terms and Information Space definition."
+    },
+    {
+      "route_id": "library-architecture",
+      "human_target": "K501_LIBRARY/SPECIFICATION/K501_LIBRARY_ARCHITECTURE_v0.1.0.md",
+      "machine_target": "K501_LIBRARY/SPECIFICATION/K501_LIBRARY_ARCHITECTURE_v0.1.0.json",
+      "related": [
+        "K501_LIBRARY/ARCHITECTURE/K501_LIBRARY_ARCHITECTURE_MODEL_v0.1.0.md",
+        "K501_LIBRARY/ARCHITECTURE/K501_LIBRARY_ARCHITECTURE_MODEL_v0.1.0.json"
+      ],
+      "purpose": "Library structure, admission and architecture model."
+    },
+    {
+      "route_id": "aionarc-risa",
+      "human_target": "K501_LIBRARY/SPECIFICATION/K501_AIONARC_RISA_ARCHITECTURE_OVERVIEW_v0.1.0.md",
+      "machine_target": "K501_LIBRARY/SPECIFICATION/K501_AIONARC_RISA_ARCHITECTURE_OVERVIEW_v0.1.0.json",
+      "related": [
+        "K501_LIBRARY/ARCHITECTURE/K501_INFORMATION_SPACE_ARCHITECTURE_MODEL_v0.1.0.md",
+        "K501_LIBRARY/ARCHITECTURE/K501_INFORMATION_SPACE_ARCHITECTURE_MODEL_v0.1.0.json"
+      ],
+      "purpose": "AIONARC/RISA architecture overview and Information Space relationships."
+    },
+    {
+      "route_id": "pair-contract",
+      "human_target": "K501_LIBRARY/SPECIFICATION/K501_INFORMATION_ARTIFACT_PAIR_CONTRACT_v0.1.0.md",
+      "machine_target": "K501_LIBRARY/SPECIFICATION/K501_INFORMATION_ARTIFACT_PAIR_CONTRACT_v0.1.0.json",
+      "purpose": "Normative MD/JSON pair requirement and validation gates."
+    },
+    {
+      "route_id": "index",
+      "human_target": "K501_LIBRARY/INDEX/K501_LIBRARY_INDEX_v0.1.0.md",
+      "machine_target": "K501_LIBRARY/INDEX/K501_LIBRARY_INDEX_v0.1.0.json",
+      "purpose": "Bounded path inventory with explicit non-completeness."
+    }
+  ],
+  "external_reference": {
+    "rights_register": "RIGHTS_REGISTER.json",
+    "scope": "eArc repository-level exact-object rights register; outside K501_LIBRARY namespace."
+  },
+  "authority": {
+    "gateway_function": "NAVIGATION_ONLY",
+    "earc_repository_authority": "NONE",
+    "earc_canonical_authority": "NONE",
+    "k501_library_canonicality": "NOT_ESTABLISHED"
+  },
+  "boundaries": [
+    "This K501 Library Gateway is distinct from the eArc repository-root Gateway.md/Gateway.json.",
+    "Navigation does not prove completeness, validity, semantic equivalence, rights clearance or canonical authority.",
+    "The README v0.1.0 records the foundation state at its own time anchor; its future/not-created labels are historical observations, not current directory inventory.",
+    "No private conversation or unreviewed workspace bulk import is implied."
+  ],
+  "invariants": [
+    "ONE_INFORMATION_OBJECT_TWO_REPRESENTATIONS",
+    "PROOF_BEFORE_STATE",
+    "RECONSTRUCT_BEFORE_EXTEND",
+    "APPEND_ONLY",
+    "NO_DRIFT",
+    "TRACEABILITY_REQUIRED",
+    "UNKNOWN_BY_DEFAULT",
+    "OPEN_UNTIL_PASS"
+  ],
+  "license": "CC-BY-4.0",
+  "grantor": "Patrick Robert Miller (Iinkognit0)"
+}
