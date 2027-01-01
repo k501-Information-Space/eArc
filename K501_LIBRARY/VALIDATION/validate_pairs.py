@@ -122,9 +122,9 @@ def validate_pair(md_path, json_path, root, rights, semantic_markers=None):
         else:
             errors.append("RIGHTS_LICENSE_UNRESOLVED")
     if license_id == "CC-BY-4.0":
-        if not re.search(r"CC\\s*BY\\s*4\\.0|CC-BY-4.0", md, re.I):
+        if not re.search(r"CC\s*BY\s*4\.0|CC-BY-4.0", md, re.I):
             warnings.append("PAIR_LICENSE_NOT_DECLARED_IN_MD")
-    elif license_id == "MIT" and not re.search(r"\\bMIT\\b", md):
+    elif license_id == "MIT" and not re.search(r"\bMIT\b", md):
         warnings.append("PAIR_LICENSE_NOT_DECLARED_IN_MD")
     for rel, grant in pair_grants.items():
         if grant:
